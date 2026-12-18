@@ -1,8 +1,5 @@
 on:
   workflow_dispatch:
-  schedule:
-    # 07:42 Shanghai time zone, every day
-    - cron: "42 23 * * *"
 jobs:
   main:
     runs-on: ubuntu-latest
